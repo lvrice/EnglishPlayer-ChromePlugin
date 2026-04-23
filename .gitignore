@@ -17,3 +17,7 @@ yarn-error.log*
 
 # Node
 node_modules/
+
+# Audio assets (distributed via GitHub Releases)
+extension/audio/*.mp3
+!extension/audio/.gitkeep
