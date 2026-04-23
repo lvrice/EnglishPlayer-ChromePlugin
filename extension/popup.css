@@ -1,0 +1,143 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  width: 350px;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+.container {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #202124;
+}
+
+.player-card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.audio-select {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #dadce0;
+  font-size: 14px;
+  background-color: #fff;
+  outline: none;
+}
+
+.main-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px; /* Reduced gap to fit speed select */
+}
+
+.speed-select {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #dadce0;
+  font-size: 12px;
+  background-color: #f1f3f4;
+  outline: none;
+  cursor: pointer;
+  color: #5f6368;
+  height: 28px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #5f6368;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: color 0.2s;
+  padding: 5px;
+}
+
+.icon-btn:hover {
+  color: #202124;
+}
+
+.tiny-text {
+  font-size: 10px;
+  margin-top: -2px;
+}
+
+.play-btn {
+  /* background-color: #5f6368; */
+  color: #5f6368;;
+  border: none;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(26, 115, 232, 0.2);
+  opacity: 0.9;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.play-btn:hover {
+  opacity: 1;
+}
+
+.play-btn:active {
+  transform: scale(0.95);
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: #5f6368;
+}
+
+#progressBar {
+  flex-grow: 1;
+  cursor: pointer;
+  height: 4px;
+  border-radius: 2px;
+  -webkit-appearance: none;
+  background: #dadce0;
+}
+
+#progressBar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #1a73e8;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+#progressBar::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+.footer {
+  text-align: center;
+  color: #9aa0a6;
+  font-size: 11px;
+}
